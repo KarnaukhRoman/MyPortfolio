@@ -1,0 +1,260 @@
+[
+  {
+    "_id": "68339d830ce9174fd7bf3c74",
+    "title": "Booki - Intégration Responsive",
+    "description": "Intégration responsive de la page d'accueil d'une agence de voyage en HTML/CSS. Mission: créer l'interface pour mobile/tablette/desktop selon maquettes Figma sans utiliser de code généré. Objectifs: maîtriser le responsive, apprendre à découper une maquette, développer une méthodologie de travail propre.",
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "Figma",
+      "frontend",
+      "integration",
+      "responsive",
+      "junior-friendly"
+    ],
+    "tech": [
+      {
+        "name": "HTML5",
+        "purpose": "Structure sémantique"
+      },
+      {
+        "name": "CSS3",
+        "purpose": "Stylisation responsive"
+      },
+      {
+        "name": "Figma",
+        "purpose": "Analyse des maquettes"
+      }
+    ],
+    "complexity": {
+      "level": 2,
+      "reasons": [
+        ""
+      ]
+    },
+    "main_image": "booki_main_image.jpg",
+    "images": [
+      "Booki_1.jpg",
+      "Booki_2.jpg",
+      "Booki_1_tablet.jpg",
+      "Booki_2_tablet.jpg",
+      "Booki_1_mobile.jpg",
+      "Booki_2_mobile.jpg",
+      "Booki_3_mobile.jpg",
+      "Booki_4_mobile.jpg"
+    ],
+    "github": "https://github.com/votre-compte/booki",
+    "demo": "https://booki-demo.votresite.com/"
+  },
+  {
+    "_id": "68339d9c0ce9174fd7bf3c76",
+    "title": "Portfolio Sophie Bluel",
+    "description": "Développement Front-End dynamique avec JavaScript pur pour un portfolio d'architecte. Key Features: • Gestion complète d'API (GET/POST) pour la galerie • Modale d'upload de médias avec preview • Système d'authentification admin • Dynamisation du DOM sans frameworks. Technos clés: JavaScript vanilla (async/await), intégration Figma, workflow from scratch avec VSCode/GitHub.",
+    "tags": [
+      "JavaScript",
+      "Fetch API",
+      "LocalStorage",
+      "frontend",
+      "dynamic UI",
+      "authentication",
+      "modals",
+      "advanced"
+    ],
+    "tech": [
+      {
+        "name": "JavaScript",
+        "purpose": "Gestion des événements et interactions dynamiques"
+      },
+      {
+        "name": "Fetch API",
+        "purpose": "Communication avec le backend (endpoints REST)"
+      },
+      {
+        "name": "LocalStorage",
+        "purpose": "Persistance du token d'authentification"
+      },
+      {
+        "name": "Figma",
+        "purpose": "Intégration responsive des maquettes"
+      }
+    ],
+    "complexity": {
+      "level": 4,
+      "reasons": [
+        "Gestion d'état sans frameworks",
+        "Validation complexe de formulaire",
+        "Upload de fichiers avec preview"
+      ]
+    },
+    "main_image": "Sophie_main_image.jpg",
+    "images": [
+      "Sophie_1.jpg",
+      "Sophie_2.jpg",
+      "Sophie_3.jpg",
+      "Sophie_4.jpg"
+    ],
+    "github": "https://github.com/votre-compte/sophie-bluel",
+    "demo": "https://sophiebluel.demo/v2"
+  },
+  {
+    "_id": "68339db20ce9174fd7bf3c78",
+    "title": "Optimisation du site Nina Carducci",
+    "description": "Optimisation complète à 100% d'un site de photographe professionnel. Réalisations: • Audit poussé avec scores initiaux critiques • Optimisation des images (WebP, lazy loading) • Correction de 100% des erreurs d'accessibilité WCAG • Amélioration du Core Web Vitals (LCP, CLS, FID) • SEO technique parfait (100/100 Lighthouse). Résultats: Temps de chargement divisé par 3, validation WAI-ARIA gold standard.",
+    "tags": [
+      "Lighthouse",
+      "WebP",
+      "accessibility",
+      "SEO",
+      "performance",
+      "optimization",
+      "Axe Core",
+      "advanced"
+    ],
+    "tech": [
+      {
+        "name": "Lighthouse CI",
+        "purpose": "Audit continu des performances"
+      },
+      {
+        "name": "WebP Converter",
+        "purpose": "Compression avancée des images"
+      },
+      {
+        "name": "Axe Core",
+        "purpose": "Correction automatique A11Y"
+      },
+      {
+        "name": "Structured Data",
+        "purpose": "Rich snippets optimisés"
+      }
+    ],
+    "complexity": {
+      "level": 5,
+      "reasons": [
+        "Optimisation full-stack critique",
+        "Atteinte du score parfait 100/100",
+        "Automatisation des audits"
+      ]
+    },
+    "main_image": "Nina_main_image.jpg",
+    "images": [
+      "Nina_1.jpg",
+      "Nina_2.jpg",
+      "Nina_3.png",
+      "Nina_4.png",
+      "Nina_5.png",
+      "Nina_6.png",
+      "Nina_6_1.png",
+      "Nina_7.png"
+    ],
+    "github": "https://github.com/votre-compte/nina-100percent",
+    "demo": "https://nina-carducci.optimized.site/"
+  },
+  {
+    "_id": "68339dc80ce9174fd7bf3c7a",
+    "title": "Le site de Kasa",
+    "description": "Développement d'une plateforme leader de location entre particuliers (500+ annonces/jour). Mission: • Implémentation front-end avec React • Configuration de React Router • Création de composants réutilisables • Intégration des maquettes avec animations CSS/SASS. Objectifs: maîtriser le routage client, l'état local et les bonnes pratiques React.",
+    "tags": [
+      "React",
+      "React Router",
+      "SASS",
+      "frontend",
+      "SPA",
+      "state management",
+      "advanced"
+    ],
+    "tech": [
+      {
+        "name": "React",
+        "purpose": "Gestion des composants UI"
+      },
+      {
+        "name": "React Router",
+        "purpose": "Navigation client-side, Configuration des routes dynamiques (paramètres URL)"
+      },
+      {
+        "name": "SASS",
+        "purpose": "Stylisation avancée"
+      },
+      {
+        "name": "Vite",
+        "purpose": "Build tool moderne"
+      }
+    ],
+    "complexity": {
+      "level": 4,
+      "reasons": [
+        "Utilisation avancée des hooks (useState, useEffect, useContext)",
+        "Implémentation de useFetch pour les données asynchrones",
+        "Gestion de contexte avec createContext/useContext",
+        "Routing complexe avec paramètres dynamiques",
+        "Intégration précise des maquettes Figma"
+      ]
+    },
+    "main_image": "kasa_main_image.jpg",
+    "images": [
+      "Kasa_1.jpg",
+      "Kasa_2.jpg",
+      "Kasa_3.jpg",
+      "Kasa_4.jpg",
+      "Kasa_1_mobile.jpg",
+      "Kasa_2_mobile.jpg",
+      "Kasa_3_mobile.jpg",
+      "Kasa_4_mobile.jpg"
+    ],
+    "github": "https://github.com/votre-compte/kasa",
+    "demo": "https://kasa-demo.votresite.com/"
+  },
+  {
+    "_id": "68339ddd0ce9174fd7bf3c7c",
+    "title": "Mon Vieux Grimoire",
+    "description": "Développement back-end d'une plateforme de notation de livres. Missions clés : • Création d'API RESTful avec Express • Gestion des opérations CRUD (livres/notes) • Authentification sécurisée • Optimisation d'images • Calcul dynamique des notes moyennes • Respect des principes Green Code.",
+    "tags": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "backend",
+      "API",
+      "authentication",
+      "JWT",
+      "CRUD",
+      "Green Code",
+      "advanced"
+    ],
+    "tech": [
+      {
+        "name": "Node.js/Express",
+        "purpose": "Serveur et routes API"
+      },
+      {
+        "name": "MongoDB/Mongoose",
+        "purpose": "Base de données et modélisation"
+      },
+      {
+        "name": "JWT",
+        "purpose": "Authentification sécurisée"
+      },
+      {
+        "name": "Multer/Sharp",
+        "purpose": "Téléchargement et optimisation d'images"
+      }
+    ],
+    "complexity": {
+      "level": 5,
+      "reasons": [
+        "Architecture MVC stricte",
+        "Sécurité avancée (validation, sanitization, cryptage)",
+        "Gestion asynchrone des données (async/await)",
+        "Optimisation des performances (Green Code)",
+        "Algorithmes de calcul de notes moyennes"
+      ]
+    },
+    "main_image": "grimoire-cover.webp",
+    "images": [
+      "grimoire-api.webp",
+      "grimoire-auth.webp"
+    ],
+    "github": "https://github.com/votre-compte/mon-vieux-grimoire",
+    "demo": "https://grimoire-demo.site.com/"
+  }
+]

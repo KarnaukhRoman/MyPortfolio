@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="700" height="520" viewBox="0 0 700 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .diagram-bg { fill: none; }
+    .diagram-box, .diagram-arrow, .diagram-line, .diagram-circle { stroke: #222; stroke-width: 2.2; }
+    .diagram-label { fill: #222; font-family: 'Oswald', 'Arial', sans-serif; font-size: 28px; letter-spacing: 1px; }
+    .diagram-label-small { fill: #222; font-family: 'Oswald', 'Arial', sans-serif; font-size: 22px; letter-spacing: 1px; }
+    .diagram-icon { filter: drop-shadow(0 0 2px #2222); }
+  </style>
+  <!-- Browser box -->
+  <rect x="60" y="40" width="220" height="100" rx="10" class="diagram-box"/>
+  <rect x="75" y="55" width="60" height="10" rx="3" class="diagram-box" stroke-width="1.2"/>
+  <circle cx="85" cy="60" r="2.5" fill="#222"/>
+  <circle cx="92" cy="60" r="2.5" fill="#222"/>
+  <circle cx="99" cy="60" r="2.5" fill="#222"/>
+  <text x="170" y="120" text-anchor="middle" class="diagram-label">BROWSER</text>
+  <!-- Arrow to Frontend -->
+  <line x1="170" y1="140" x2="170" y2="180" class="diagram-arrow" marker-end="url(#arrowhead)"/>
+  <!-- Frontend box -->
+  <rect x="60" y="180" width="220" height="140" rx="16" class="diagram-box"/>
+  <text x="170" y="210" text-anchor="middle" class="diagram-label">FRONTEND</text>
+  <!-- React icon -->
+  <g class="diagram-icon">
+    <image href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" x="90" y="225" width="40" height="40" style="filter: grayscale(1) brightness(0.2);"/>
+  </g>
+  <!-- Vite icon -->
+  <g class="diagram-icon">
+    <image href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" x="150" y="225" width="40" height="40" style="filter: grayscale(1) brightness(0.2);"/>
+  </g>
+  <!-- Sass icon -->
+  <g class="diagram-icon">
+    <image href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" x="210" y="225" width="40" height="40" style="filter: grayscale(1) brightness(0.2);"/>
+  </g>
+  <!-- Arrow to Backend -->
+  <line x1="280" y1="250" x2="420" y2="110" class="diagram-arrow" marker-end="url(#arrowhead)"/>
+  <!-- Backend box -->
+  <rect x="420" y="40" width="220" height="140" rx="16" class="diagram-box"/>
+  <text x="530" y="80" text-anchor="middle" class="diagram-label">BACKEND</text>
+  <!-- Python icon -->
+  <g class="diagram-icon">
+    <image href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" x="450" y="100" width="40" height="40" style="filter: grayscale(1) brightness(0.2);"/>
+  </g>
+  <!-- FastAPI icon -->
+  <g class="diagram-icon">
+    <image href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" x="510" y="100" width="40" height="40" style="filter: grayscale(1) brightness(0.2);"/>
+  </g>
+  <text x="570" y="130" class="diagram-label-small">fastAPI</text>
+  <!-- Arrow to MongoDB -->
+  <line x1="530" y1="180" x2="530" y2="320" class="diagram-arrow" marker-end="url(#arrowhead)"/>
+  <!-- MongoDB -->
+  <ellipse cx="530" cy="350" rx="70" ry="32" class="diagram-box" fill="none"/>
+  <rect x="460" y="350" width="140" height="60" rx="24" class="diagram-box" fill="none"/>
+  <image href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" x="500" y="355" width="60" height="40" style="filter: grayscale(1) brightness(0.2);"/>
+  <text x="530" y="410" text-anchor="middle" class="diagram-label">MONGODB</text>
+  <!-- Arrow from Frontend to Backend (API) -->
+  <line x1="280" y1="320" x2="420" y2="180" class="diagram-arrow" marker-end="url(#arrowhead)"/>
+  <!-- Arrow from Backend to Frontend (API response) -->
+  <line x1="420" y1="180" x2="280" y2="320" class="diagram-arrow" marker-end="url(#arrowhead)" opacity="0.5"/>
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 3, 0 6" fill="#222" />
+    </marker>
+  </defs>
+</svg> 

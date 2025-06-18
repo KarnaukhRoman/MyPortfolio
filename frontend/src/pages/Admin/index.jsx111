@@ -1,0 +1,66 @@
+import { useState } from 'react';
+import './Admin.scss';
+
+function Admin() {
+  const [section, setSection] = useState('about');
+
+  return (
+    <div className="login-page">
+      <div className="login-card" style={{ minHeight: 420 }}>
+        <div style={{ display: 'flex', gap: 16, marginBottom: 24, width: '100%' }}>
+          <button
+            className={`login-btn${section === 'about' ? '' : ' outline'}`}
+            style={{ flex: 1, background: section === 'about' ? '#222' : '#fff', color: section === 'about' ? '#fff' : '#222', border: section === 'about' ? 'none' : '2px solid #222' }}
+            onClick={() => setSection('about')}
+          >
+            О себе
+          </button>
+          <button
+            className={`login-btn${section === 'projects' ? '' : ' outline'}`}
+            style={{ flex: 1, background: section === 'projects' ? '#222' : '#fff', color: section === 'projects' ? '#fff' : '#222', border: section === 'projects' ? 'none' : '2px solid #222' }}
+            onClick={() => setSection('projects')}
+          >
+            Проекты
+          </button>
+        </div>
+        {section === 'about' && (
+          <form className="login-form" style={{ width: '100%' }}>
+            <h3 className="login-title" style={{ fontSize: 22 }}>Редактировать информацию о себе</h3>
+            <textarea
+              className="login-input"
+              style={{ minHeight: 100, resize: 'vertical' }}
+              placeholder="О себе..."
+              // value, onChange — добавить позже
+            />
+            <button className="login-btn" type="submit">Сохранить</button>
+          </form>
+        )}
+        {section === 'projects' && (
+          <div style={{ width: '100%' }}>
+            <h3 className="login-title" style={{ fontSize: 22 }}>Мои проекты</h3>
+            {/* Список проектов — заглушка */}
+            <div style={{ margin: '16px 0' }}>
+              <div style={{ background: '#f8fafc', borderRadius: 12, padding: 12, marginBottom: 8 }}>
+                <b>Project Title</b>
+                <div style={{ fontSize: 14, color: '#555' }}>Описание проекта...</div>
+                <div style={{ marginTop: 8 }}>
+                  <button className="login-btn" style={{ fontSize: 14, padding: '6px 18px', marginRight: 8 }}>Редактировать</button>
+                  <button className="login-btn outline" style={{ fontSize: 14, padding: '6px 18px', background: '#fff', color: '#222', border: '2px solid #222' }}>Удалить</button>
+                </div>
+              </div>
+            </div>
+            {/* Форма добавления нового проекта */}
+            <form className="login-form" style={{ width: '100%', marginTop: 24 }}>
+              <input className="login-input" placeholder="Название проекта" />
+              <textarea className="login-input" placeholder="Описание" style={{ minHeight: 60, resize: 'vertical' }} />
+              <input className="login-input" placeholder="Ссылка на проект (опционально)" />
+              <button className="login-btn" type="submit">Добавить проект</button>
+            </form>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export default Admin; 

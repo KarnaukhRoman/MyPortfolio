@@ -1,0 +1,49 @@
+import './styles.scss';
+import logo from '../../assets/logo.svg';
+import diagram from '../../../public/diagram.svg';
+
+const Home = () => {
+  return (
+    <div className="home">
+      <section className="home__welcome">
+        <div className="home__welcome-content">
+          <div className="home__avatar-placeholder">
+            {/* Здесь будет фото */}
+          </div>
+          <div className="home__welcome-text">
+            <div className="home__welcome-title-block">
+              <h1 className="home__title">Welcome</h1>
+            </div>
+            <p className="home__desc">Lorem ipsum dolor sit amet consectetur. In ornare venenatis posuere eu.</p>
+            <a href="#" className="home__cv-btn">Download my CV</a>
+          </div>
+        </div>
+      </section>
+      <section className="home__tech">
+        <div className="home__tech-blocks">
+          <h2 className="home__tech-title">Technologies used in building this portfolio</h2>
+          <div className="home__tech-card home__tech-card--frontend">
+            <div className="home__tech-card-title">FRONTEND</div>
+            <div className="home__tech-list">
+              <div className="home__tech-item"><i className="devicon-react-original colored"></i> REACT+VITE</div>
+              <div className="home__tech-item"><i className="devicon-sass-original colored"></i> SASS + BEM</div>
+            </div>
+          </div>
+          <div className="home__tech-card home__tech-card--diagram">
+            {/* Здесь будет ваша картинка взаимодействия фронтенда и бэкенда */}
+          </div>
+          <div className="home__tech-card home__tech-card--backend">
+            <div className="home__tech-card-title">BACKEND</div>
+            <div className="home__tech-list">
+              <div className="home__tech-item"><i className="devicon-python-plain colored"></i> Python</div>
+              <div className="home__tech-item"><i className="devicon-fastapi-plain colored"></i> FastAPI</div>
+              <div className="home__tech-item"><i className="devicon-mongodb-plain colored"></i> MongoDB</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default Home;

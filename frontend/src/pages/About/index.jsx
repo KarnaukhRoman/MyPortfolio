@@ -1,0 +1,101 @@
+import React, { useState, useEffect } from "react";
+// import data from "../../database/about.json"; // Импорт JSON
+import ImgAbout from "../../assets/1024.jpeg";
+import useFetch from "../../utils/hooks"
+// 
+import {API_URL} from '../../main'
+import './styles.scss';
+
+const categoryIcons = {
+  experience: (color="#fff") => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3v4"/><path d="M8 3v4"/></svg>,
+  skills: (color="#fff") => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M14.31 8l5.74 9.94"/><path d="M9.69 8h11.48"/><path d="M7.38 12l5.74-9.94"/><path d="M9.69 16L3.95 6.06"/><path d="M14.31 16H2.83"/></svg>,
+  education: (color="#fff") => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 12l-10-7-10 7 10 7 10-7z"/><path d="M2 12v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-7"/></svg>,
+  biography: (color="#fff") => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v9"/><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-1a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v1z"/></svg>,
+};
+
+function About() {
+    const [selectedCategory, setSelectedCategory] = useState("");
+    const categoryOrder = ["experience", "skills", "education", "biography"];
+    const { data, error, loading } = useFetch(`${API_URL}/about`)
+ 
+    useEffect(() => {
+    if (data?.categories) {  
+        const categories = Object.keys(data.categories).sort(
+        (a, b) => categoryOrder.indexOf(a) - categoryOrder.indexOf(b)
+        );
+        setSelectedCategory(categories[0]);
+    }
+    }, [data]);
+
+    if (!data || !data.categories) return <div>Завантаження...</div>;
+        const categories = Object.keys(data.categories).sort(
+        (a, b) => categoryOrder.indexOf(a) - categoryOrder.indexOf(b)
+    );
+
+
+    return (
+    <div className="about">
+        <section className="about-block">
+            <div className="about-block__image">
+                <img src={ImgAbout} alt="" />
+            </div>
+            <div className="about-block__text">
+                <p>{data.about_me.summary}</p>
+            </div>
+        </section>
+        <section className="about-description">
+            <div className="about-description__tabs">
+                {categories.map((category) => (
+                    <button
+                        key={category}
+                        className={`about-tab${selectedCategory === category ? ' about-tab--active' : ''}`}
+                        onClick={() => setSelectedCategory(category)}
+                    >
+                        <span className="about-tab__icon">{categoryIcons[category](selectedCategory === category ? "#222" : "#fff")}</span>
+                        {category.charAt(0).toUpperCase() + category.slice(1)}
+                    </button>
+                ))}
+            </div>
+            <div className="about-description__detail">
+                <h1>{selectedCategory.charAt(0).toUpperCase() + selectedCategory.slice(1)}</h1>
+                <div className="about-cards">
+                    {selectedCategory === "education" &&
+                        data.categories.education.map((edu, index) => (
+                            <div key={index} className="about-card">
+                                <h3>{edu.place}</h3>
+                                <div className="about-card__meta">{edu.years} • {edu.degree}</div>
+                                <div className="about-card__desc">{edu.specialty}</div>
+                            </div>
+                        ))}
+                    {selectedCategory === "experience" &&
+                        data.categories.experience.map((exp, index) => (
+                            <div key={index} className="about-card">
+                                <h3>{exp.company}</h3>
+                                <div className="about-card__meta">{exp.role} ({exp.years})</div>
+                                <ul className="about-card__list">
+                                    {exp.description.map((desc, i) => <li key={i}>{desc}</li>)}
+                                </ul>
+                            </div>
+                        ))}
+                    {selectedCategory === "skills" &&
+                        data.categories.skills.map((skill, index) => (
+                            <div key={index} className="about-card about-card--skill">
+                                <div className="about-card__skill-title">{skill.technology}</div>
+                                <div className="about-card__skill-desc">{skill.description}</div>
+                                <div className="about-card__skill-level">
+                                    {[...Array(5)].map((_, i) => (
+                                        <span key={i} className={`about-card__dot${i < skill.level ? ' about-card__dot--active' : ''}`}></span>
+                                    ))}
+                                </div>
+                            </div>
+                        ))}
+                    {selectedCategory === "biography" && <div className="about-card about-card--bio">{data.categories.biography || data.bio}</div>}
+                </div>
+            </div>
+        </section>
+    </div>
+    )
+};
+
+
+export default About;

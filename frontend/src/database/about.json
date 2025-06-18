@@ -1,0 +1,430 @@
+{
+  "about_me":{
+    "name": "Роман",
+    "profession": "Développeur WEB Python",
+    "summary":"Développeur WEB Python avec une bonne maitrise de la programmation orientée objet et une expérience approfondie en technologys réseaux. J'aime travailler en équipe et relever des défis personnels et professionnels."
+    },
+    "categories": {
+        "biography": "",
+        "education": [
+            {
+            "place": "Université nationale Volodymyr Dal de l'est de l'Ukraine",
+            "years": "1997–2004",
+            "degree": "Spécialiste",
+            "specialty": "Dispositifs électroniques"
+            },
+            {
+            "place": "Cisco Networking Academy (Kiev, Ukraine)",
+            "years": "2020–2021",
+            "degree": "Certification",
+            "specialty": "CCNP Enterprise Core"
+            },
+            {
+            "place": "Information Technology School 'GoIT' (Kiev, Ukraine)",
+            "years": "2023–2024",
+            "degree": "Formation",
+            "specialty": "Développeur Python"
+            },
+            {
+            "place": "OpenClassRooms & GRETA du Limousin",
+            "years": "2024–2025",
+            "degree": "Formation",
+            "specialty": "Développement Web et Web mobile"
+            }
+        ],
+        "experience": [
+            {
+            "company": "JSC Oschadbank (filiale régionale de Lougansk, Ukraine)",
+            "role": "Directeur du Département Informatique",
+            "years": "1998–2018",
+            "description": [
+                "Mise en place de logiciels et maintenance des serveurs.",
+                "Développement de stratégies informatiques pour les succursales bancaires.",
+                "Acquisition de matériel informatique et réseaux."
+            ]
+            },
+            {
+            "company": "JSC Oschadbank (siège, Kiev, Ukraine)",
+            "role": "Adjoint de direction du Département Réseaux et Télécommunications",
+            "years": "2018–2022",
+            "description": [
+                "Gestion des services WAN, vidéo, téléphonie et des réseaux régionaux.",
+                "Participation à la stratégie de développement des télécommunications."
+            ]
+            }
+        ],
+        "skills": [
+            {
+            "technology": "HTML",
+            "description": "Langage de base pour la structure d'une page web",
+            "level": 5,
+            "category": "frontend",
+            "icon": "html5"
+            },
+            {
+            "technology": "CSS",
+            "description": "Stylisation des pages web",
+            "level": 5,
+            "category": "frontend",
+            "icon": "css3"
+            },
+            {
+            "technology": "JavaScript",
+            "description": "Interaction et logique côté client",
+            "level": 4,
+            "category": "frontend",
+            "icon": "javascript"
+            },
+            {
+            "technology": "React",
+            "description": "Librairie pour construire des interfaces dynamiques",
+            "level": 4,
+            "category": "frontend",
+            "icon": "react"
+            },
+            {
+            "technology": "Python",
+            "description": "Langage principal pour la logique backend",
+            "level": 5,
+            "category": "backend",
+            "icon": "python"
+            },
+            {
+            "technology": "Django",
+            "description": "Framework web pour le développement rapide",
+            "level": 3,
+            "category": "backend",
+            "icon": "django"
+            },
+            {
+            "technology": "FastAPI",
+            "description": "Framework moderne pour construire des API",
+            "level": 5,
+            "category": "backend",
+            "icon": "fastapi"
+            },
+            {
+            "technology": "Aiohttp",
+            "description": "Framework async pour applications web",
+            "level": 3,
+            "category": "backend",
+            "icon": "aiohttp"
+            },
+            {
+            "technology": "PostgreSQL",
+            "description": "Base de données relationnelle puissante",
+            "level": 4,
+            "category": "database",
+            "icon": "postgresql"
+            },
+            {
+            "technology": "MongoDB",
+            "description": "Base de données NoSQL orientée document",
+            "level": 4,
+            "category": "database",
+            "icon": "mongodb"
+            },
+            {
+            "technology": "Redis",
+            "description": "Base de données clé-valeur en mémoire",
+            "level": 3,
+            "category": "database",
+            "icon": "redis"
+            },
+            {
+            "technology": "Docker",
+            "description": "Conteneurisation d'applications",
+            "level": 4,
+            "category": "devops",
+            "icon": "docker"
+            },
+            {
+            "technology": "Git",
+            "description": "Système de contrôle de version",
+            "level": 5,
+            "category": "devops",
+            "icon": "git"
+            },
+            {
+            "technology": "GitHub",
+            "description": "Plateforme pour héberger du code source",
+            "level": 5,
+            "category": "devops",
+            "icon": "github"
+            },
+            {
+            "technology": "Modèle OSI",
+            "description": "Architecture réseau en 7 couches",
+            "level": 5,
+            "category": "réseau",
+            "icon": "osi"
+            },
+            {
+            "technology": "TCP/IP",
+            "description": "Stack protocolaire fondamental",
+            "level": 5,
+            "category": "réseau",
+            "icon": "tcp-ip"
+            },
+            {
+            "technology": "IPv4",
+            "description": "Adressage, subnetting, VLSM, NAT/PAT",
+            "level": 5,
+            "category": "réseau",
+            "icon": "ipv4"
+            },
+            {
+            "technology": "IPv6",
+            "description": "Adressage 128-bit et transition IPv4/IPv6",
+            "level": 4,
+            "category": "réseau",
+            "icon": "ipv6"
+            },
+            {
+            "technology": "Subnetting",
+            "description": "Division en sous-réseaux (CIDR, netmask)",
+            "level": 5,
+            "category": "réseau",
+            "icon": "subnet"
+            },
+            {
+            "technology": "VLSM",
+            "description": "Masques de sous-réseau de longueur variable",
+            "level": 4,
+            "category": "réseau",
+            "icon": "vlsm"
+            },
+            {
+            "technology": "IEEE 802.3",
+            "description": "Standard Ethernet",
+            "level": 5,
+            "category": "réseau",
+            "icon": "ethernet"
+            },
+            {
+            "technology": "IEEE 802.1Q",
+            "description": "VLAN Tagging (Trunking)",
+            "level": 5,
+            "category": "réseau",
+            "icon": "vlan"
+            },
+            {
+            "technology": "IEEE 802.11",
+            "description": "Standards Wi-Fi",
+            "level": 3,
+            "category": "réseau",
+            "icon": "wifi"
+            },
+            {
+            "technology": "VLAN",
+            "description": "Segmentation réseau (802.1Q, ISL)",
+            "level": 5,
+            "category": "réseau",
+            "icon": "vlan"
+            },
+            {
+            "technology": "Spanning Tree",
+            "description": "STP/RSTP/MSTP - Protocoles anti-boucle",
+            "level": 5,
+            "category": "réseau",
+            "icon": "stp"
+            },
+            {
+            "technology": "EtherChannel",
+            "description": "Agrégation de liens (LACP, PAgP)",
+            "level": 4,
+            "category": "réseau",
+            "icon": "etherchannel"
+            },
+            {
+            "technology": "VTP",
+            "description": "VLAN Trunking Protocol",
+            "level": 3,
+            "category": "réseau",
+            "icon": "vtp"
+            },
+            {
+            "technology": "Port Security",
+            "description": "Sécurisation des ports switch",
+            "level": 4,
+            "category": "sécurité",
+            "icon": "port-security"
+            },
+            {
+            "technology": "OSPF",
+            "description": "Protocole à état de liens",
+            "level": 5,
+            "category": "réseau",
+            "icon": "ospf"
+            },
+            {
+            "technology": "EIGRP",
+            "description": "Protocole hybride Cisco",
+            "level": 5,
+            "category": "réseau",
+            "icon": "eigrp"
+            },
+            {
+            "technology": "BGP",
+            "description": "Routage inter-AS",
+            "level": 4,
+            "category": "réseau",
+            "icon": "bgp"
+            },
+            {
+            "technology": "PBR",
+            "description": "Policy-Based Routing",
+            "level": 3,
+            "category": "réseau",
+            "icon": "pbr"
+            },
+            {
+            "technology": "Route Summarization",
+            "description": "Summarisation de routes",
+            "level": 4,
+            "category": "réseau",
+            "icon": "route-summary"
+            },
+            {
+            "technology": "HSRP/VRRP",
+            "description": "Protocoles de redondance",
+            "level": 4,
+            "category": "réseau",
+            "icon": "redundancy"
+            },
+            {
+            "technology": "MPLS",
+            "description": "Commutation par étiquettes",
+            "level": 4,
+            "category": "réseau",
+            "icon": "mpls"
+            },
+            {
+            "technology": "DMVPN",
+            "description": "Réseau privé dynamique",
+            "level": 4,
+            "category": "réseau",
+            "icon": "dmvpn"
+            },
+            {
+            "technology": "GRE",
+            "description": "Encapsulation de protocoles",
+            "level": 4,
+            "category": "réseau",
+            "icon": "gre"
+            },
+            {
+            "technology": "IPSec",
+            "description": "Chiffrement de trafic",
+            "level": 4,
+            "category": "sécurité",
+            "icon": "ipsec"
+            },
+            {
+            "technology": "VPN Site-to-Site",
+            "description": "Tunnels sécurisés",
+            "level": 4,
+            "category": "sécurité",
+            "icon": "vpn"
+            },
+            {
+            "technology": "QoS",
+            "description": "Priorisation du trafic (LLQ, CBWFQ)",
+            "level": 4,
+            "category": "réseau",
+            "icon": "qos"
+            },
+            {
+            "technology": "CoS/DSCP",
+            "description": "Classification du trafic",
+            "level": 4,
+            "category": "réseau",
+            "icon": "cos"
+            },
+            {
+            "technology": "Cisco ASA",
+            "description": "Pare-feu nouvelle génération",
+            "level": 4,
+            "category": "sécurité",
+            "icon": "cisco-asa"
+            },
+            {
+            "technology": "ACL",
+            "description": "Listes de contrôle d'accès (Standard/Extended)",
+            "level": 5,
+            "category": "sécurité",
+            "icon": "acl"
+            },
+            {
+            "technology": "Zone-Based Firewall",
+            "description": "Pare-feu basé sur zones",
+            "level": 4,
+            "category": "sécurité",
+            "icon": "firewall"
+            },
+            {
+            "technology": "NetFlow",
+            "description": "Analyse de flux réseau",
+            "level": 4,
+            "category": "réseau",
+            "icon": "netflow"
+            },
+            {
+            "technology": "SNMP",
+            "description": "Supervision réseau",
+            "level": 3,
+            "category": "réseau",
+            "icon": "snmp"
+            },
+            {
+            "technology": "Wireshark",
+            "description": "Analyse de paquets",
+            "level": 4,
+            "category": "réseau",
+            "icon": "wireshark"
+            },
+            {
+            "technology": "Ping/Traceroute",
+            "description": "Diagnostic de base",
+            "level": 5,
+            "category": "réseau",
+            "icon": "diagnostic"
+            },
+            {
+            "technology": "VRF",
+            "description": "Virtual Routing and Forwarding",
+            "level": 3,
+            "category": "réseau",
+            "icon": "vrf"
+            },
+            {
+            "technology": "Python (Network)",
+            "description": "Automatisation réseaux avec Python",
+            "level": 4,
+            "category": "réseau",
+            "icon": "python"
+            },
+            {
+            "technology": "Ansible",
+            "description": "Gestion de configuration",
+            "level": 3,
+            "category": "réseau",
+            "icon": "ansible"
+            },
+            {
+            "technology": "SD-WAN",
+            "description": "Superposition logicielle pour WAN",
+            "level": 4,
+            "category": "réseau",
+            "icon": "sd-wan"
+            },
+            {
+            "technology": "IWAN",
+            "description": "Infrastructure WAN intelligente Cisco",
+            "level": 3,
+            "category": "réseau",
+            "icon": "iwan"
+            }
+        ]
+   }
+}

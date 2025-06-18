@@ -1,0 +1,316 @@
+.home {
+  min-height: 100vh;
+  color: #222;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.home__welcome {
+  padding: 90px 0 40px 0;
+  display: flex;
+  justify-content: center;
+}
+.home__welcome-content {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  @media (max-width: 900px) {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+.home__avatar-placeholder {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 3px solid #eaeaea;
+  background: #f5f6fa;
+  @media (max-width: 600px) {
+    width: 180px;
+    height: 180px;
+  }
+}
+.home__welcome-text {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  @media (max-width: 900px) {
+    align-items: center;
+    text-align: center;
+  }
+}
+.home__welcome-title-block {
+  @media (max-width: 900px) {
+    order: -1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+.home__title {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+.home__desc {
+  font-size: 20px;
+  margin-bottom: 24px;
+  color: #444;
+}
+.home__cv-btn {
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px 28px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  outline: none;
+  box-shadow: 0 2px 8px #2222;
+  min-width: 120px;
+  justify-content: center;
+  text-decoration: none;
+}
+.home__cv-btn:active, .home__cv-btn:focus {
+  background: #fff;
+  color: #222;
+  border: 2px solid #222;
+  box-shadow: 0 2px 12px #2222;
+}
+
+.home__tech {
+  margin: 0 auto 40px auto;
+  max-width: 1100px;
+  width: 100%;
+  padding: 0 8px;
+}
+.home__tech-blocks {
+  background: #f8fafc;
+  border-radius: 22px;
+  box-shadow: 0 4px 24px #2222;
+  padding: 32px 24px;
+  min-height: 220px;
+  margin: 0 auto;
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  flex-direction: row;
+  position: relative;
+}
+.home__tech-title {
+  width: 100%;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 32px;
+  letter-spacing: -0.5px;
+  margin-top: 0;
+}
+.home__tech-card,
+.home__tech-card--frontend,
+.home__tech-card--backend,
+.home__tech-card--diagram {
+  min-width: 220px;
+  flex: 1 1 260px;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  max-width: 340px;
+  max-height: none;
+}
+.home__tech-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 32px 24px;
+  min-width: 260px;
+  min-height: 220px;
+  box-shadow: 0 2px 16px #0001;
+  border: 1.5px solid #eaeaea;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  &-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+    color: #007aff;
+  }
+  .home__tech-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+  }
+  .home__tech-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    i {
+      font-size: 32px;
+    }
+  }
+}
+
+.home__tech-card--diagram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f6fa;
+  border: 1.5px dashed #007aff55;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px #0001;
+  padding: 18px;
+  min-width: 220px;
+  max-width: 340px;
+  width: 100%;
+  height: auto;
+}
+.home__tech-diagram {
+  max-width: 180px;
+  max-height: 160px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 900px) {
+  .home__welcome-content {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .home__tech-blocks {
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+  }
+  .home__tech-card,
+  .home__tech-card--frontend,
+  .home__tech-card--backend,
+  .home__tech-card--diagram {
+    min-width: 180px;
+    max-width: 98vw;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    flex-basis: unset;
+  }
+  .home__tech-title {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+}
+
+.home__footer {
+  margin-top: auto;
+  padding: 32px 0 16px 0;
+  border-top: 2px solid #eaeaea;
+  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.home__footer-socials {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 8px;
+}
+.home__footer-social {
+  width: 38px;
+  height: 38px;
+  background: #eaeaea;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  &:hover {
+    background: #007aff;
+  }
+  &--linkedin::before {
+    content: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg');
+    width: 24px;
+    height: 24px;
+    display: block;
+  }
+  &--github::before {
+    content: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg');
+    width: 24px;
+    height: 24px;
+    display: block;
+  }
+  &--telegram::before {
+    content: url('https://cdn.jsdelivr.net/gh/devicons/devicon/icons/telegram/telegram-original.svg');
+    width: 24px;
+    height: 24px;
+    display: block;
+  }
+  &--other::before {
+    content: '';
+    width: 24px;
+    height: 24px;
+    display: block;
+    background: #bbb;
+    border-radius: 4px;
+  }
+}
+.home__footer-logo-block {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.home__footer-logo {
+  width: 32px;
+  height: 32px;
+}
+.home__footer-logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+.home__footer-logo-main {
+  font-weight: 700;
+  color: #222;
+  font-size: 16px;
+}
+.home__footer-logo-sub {
+  color: #7ed957;
+  font-size: 11px;
+  font-weight: 500;
+}
+.home__footer-desc {
+  color: #222;
+  font-size: 16px;
+  text-align: center;
+  max-width: 420px;
+}
+
+@media (max-width: 600px) {
+  .home__welcome {
+    padding: 64px 0 24px 0;
+  }
+  .home__footer {
+    padding: 18px 0 8px 0;
+    gap: 10px;
+  }
+  .home__footer-desc {
+    font-size: 13px;
+    max-width: 98vw;
+  }
+  .home__tech {
+    padding: 0 2px;
+  }
+} 

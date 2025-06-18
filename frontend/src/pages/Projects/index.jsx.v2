@@ -1,0 +1,29 @@
+import { useState } from "react";
+import Carousel from "../../components/Carousel";
+// import ProjectDetails from "../components/ProjectDetails"; // поки не створено
+
+function Projects() {
+  const [selectedProject, setSelectedProject] = useState(null);
+
+  return (
+    <section>
+      <Carousel onProjectSelect={setSelectedProject} />
+      {selectedProject && 
+    //   <ProjectDetails project={selectedProject} />}
+        (<div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
+          <div className="bg-white rounded-lg p-6 max-w-2xl w-full">
+            <h2 className="text-2xl font-bold mb-4">{selectedProject.title}</h2>
+            <p>{selectedProject.description}</p>
+            <button 
+              onClick={() => setSelectedProject(null)}
+              className="mt-4 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+            >
+              Закрити
+            </button>
+          </div>
+        </div>)}
+    </section>
+  );
+}
+
+export default Projects;

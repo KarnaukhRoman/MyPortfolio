@@ -1,0 +1,38 @@
+// У твоєму головному компоненті
+import { useState } from 'react';
+import ProjectCarousel from '../../components/ProjectCarousel';
+
+function Projects() {
+  const [selectedProject, setSelectedProject] = useState(null);
+
+  const handleProjectClick = (project) => {
+    console.log('Вибраний проект:', project);
+    setSelectedProject(project);
+    // Тут можеш відкрити модалку, перейти на сторінку проекту і т.д.
+  };
+
+  return (
+    <div className="py-10">
+      <h1 className="text-center text-3xl font-bold mb-8">Мої Проекти</h1>
+      <ProjectCarousel onProjectClick={handleProjectClick} />
+      
+      {/* Приклад модалки з деталями */}
+      {selectedProject && (
+        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
+          <div className="bg-white rounded-lg p-6 max-w-2xl w-full">
+            <h2 className="text-2xl font-bold mb-4">{selectedProject.title}</h2>
+            <p>{selectedProject.description}</p>
+            <button 
+              onClick={() => setSelectedProject(null)}
+              className="mt-4 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+            >
+              Закрити
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default Projects;
