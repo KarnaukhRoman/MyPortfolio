@@ -1,9 +1,8 @@
 import { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import './ProjectCarousel.scss';
-import projects from '../../database/projects.json';
 
-const ProjectCarousel = ({ onProjectClick }) => {
+const ProjectCarousel = ({ onProjectClick, projects = [] }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
 

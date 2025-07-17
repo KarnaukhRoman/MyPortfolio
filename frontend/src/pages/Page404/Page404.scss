@@ -1,0 +1,145 @@
+.not-found-page {
+  min-height: 100vh;
+  background: none;
+  color: #222;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 0;
+}
+
+.not-found-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.not-found-content {
+  background: #fff;
+  border-radius: 18px;
+  padding: 48px 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border: 1.5px solid #eaeaea;
+}
+
+.not-found-title {
+  font-size: 72px;
+  font-weight: 700;
+  color: #007AFF;
+  margin: 0 0 16px 0;
+  line-height: 1;
+}
+
+.not-found-subtitle {
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+  margin: 0 0 16px 0;
+}
+
+.not-found-description {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.5;
+  margin: 0 0 32px 0;
+}
+
+.not-found-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.not-found-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+  
+  &--primary {
+    background: #007AFF;
+    color: #fff;
+    
+    &:hover {
+      background: #0056b3;
+      transform: translateY(-2px);
+    }
+  }
+  
+  &--secondary {
+    background: #fff;
+    color: #222;
+    border-color: #222;
+    
+    &:hover {
+      background: #222;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .not-found-page {
+    padding: 24px 0;
+  }
+  
+  .not-found-container {
+    padding: 0 16px;
+  }
+  
+  .not-found-content {
+    padding: 40px 24px;
+  }
+  
+  .not-found-title {
+    font-size: 56px;
+  }
+  
+  .not-found-subtitle {
+    font-size: 24px;
+  }
+  
+  .not-found-actions {
+    align-items: center;
+  }
+  
+  .not-found-btn {
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .not-found-container {
+    padding: 0 12px;
+  }
+  
+  .not-found-content {
+    padding: 32px 20px;
+  }
+  
+  .not-found-title {
+    font-size: 48px;
+  }
+  
+  .not-found-subtitle {
+    font-size: 20px;
+  }
+  
+  .not-found-description {
+    font-size: 14px;
+  }
+  
+  .not-found-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+} 

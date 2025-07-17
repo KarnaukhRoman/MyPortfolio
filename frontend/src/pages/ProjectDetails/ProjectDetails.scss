@@ -1,0 +1,488 @@
+.project-details-page {
+  min-height: 100vh;
+  background: none;
+  color: #222;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  padding: 32px 0 40px 0;
+}
+
+.project-details-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+// Header
+.project-details-header {
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.project-details-back-btn {
+  background: none;
+  border: none;
+  color: #007AFF;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: color 0.2s ease;
+  align-self: flex-start;
+  
+  &:hover {
+    color: #0056b3;
+  }
+}
+
+.project-details-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  margin: 0;
+  line-height: 1.2;
+}
+
+// Main image
+.project-details-main {
+  margin-bottom: 40px;
+}
+
+.project-details-image {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.project-details-main-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+// Info section
+.project-details-info {
+  background: #fff;
+  border-radius: 18px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+  border: 1.5px solid #eaeaea;
+}
+
+.project-details-description {
+  margin-bottom: 32px;
+  
+  h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #222;
+    margin: 0 0 16px 0;
+  }
+  
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+    margin: 0;
+  }
+}
+
+// Tags
+.project-details-tags {
+  margin-bottom: 32px;
+  
+  h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin: 0 0 16px 0;
+  }
+}
+
+.project-details-tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-details-tag {
+  background: #f5f5f7;
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 16px;
+  border: 1px solid #eaeaea;
+}
+
+// Technologies
+.project-details-tech {
+  margin-bottom: 32px;
+  
+  h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin: 0 0 16px 0;
+  }
+}
+
+.project-details-tech-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.project-details-tech-item {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 8px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  
+  strong {
+    color: #222;
+    font-weight: 600;
+  }
+}
+
+// Complexity
+.project-details-complexity {
+  margin-bottom: 32px;
+  
+  h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin: 0 0 16px 0;
+  }
+}
+
+.project-details-complexity-level {
+  font-size: 18px;
+  font-weight: 600;
+  color: #007AFF;
+  margin-bottom: 12px;
+}
+
+.project-details-complexity-reasons {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  
+  li {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #444;
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+    
+    &:before {
+      content: "•";
+      color: #007AFF;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+  }
+}
+
+// Action buttons
+.project-details-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.project-details-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+  
+  &--demo {
+    background: #007AFF;
+    color: #fff;
+    
+    &:hover {
+      background: #0056b3;
+      transform: translateY(-2px);
+    }
+  }
+  
+  &--github {
+    background: #fff;
+    color: #222;
+    border-color: #222;
+    
+    &:hover {
+      background: #222;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+// Gallery
+.project-details-gallery {
+  background: #fff;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+  border: 1.5px solid #eaeaea;
+  
+  h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #222;
+    margin: 0 0 24px 0;
+    text-align: center;
+  }
+}
+
+.project-details-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.project-details-gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  cursor: pointer;
+  position: relative;
+  
+  &:hover {
+    transform: scale(1.02);
+    
+    .project-details-gallery-overlay {
+      opacity: 1;
+    }
+  }
+}
+
+.project-details-gallery-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.project-details-gallery-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project-details-gallery-zoom {
+  font-size: 24px;
+  color: white;
+}
+
+// Gallery Modal
+.gallery-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.gallery-modal-content {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gallery-modal-close {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+  
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.gallery-modal-image-container {
+  max-width: 100%;
+  max-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-modal-image {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.gallery-modal-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.gallery-modal-nav-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 12px 16px;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+  
+  &:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+}
+
+.gallery-modal-counter {
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .project-details-page {
+    padding: 24px 0 32px 0;
+  }
+  
+  .project-details-container {
+    padding: 0 16px;
+  }
+  
+  .project-details-title {
+    font-size: 28px;
+  }
+  
+  .project-details-info {
+    padding: 24px;
+  }
+  
+  .project-details-description h2 {
+    font-size: 20px;
+  }
+  
+  .project-details-tech h3,
+  .project-details-complexity h3,
+  .project-details-tags h3 {
+    font-size: 18px;
+  }
+  
+  .project-details-gallery {
+    padding: 24px;
+  }
+  
+  .project-details-gallery h3 {
+    font-size: 20px;
+  }
+  
+  .project-details-gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  
+  .project-details-gallery-img {
+    height: 140px;
+  }
+  
+  // Gallery Modal Mobile
+  .gallery-modal {
+    padding: 10px;
+  }
+  
+  .gallery-modal-close {
+    top: -30px;
+    font-size: 20px;
+  }
+  
+  .gallery-modal-nav {
+    gap: 15px;
+    margin-top: 15px;
+  }
+  
+  .gallery-modal-nav-btn {
+    font-size: 20px;
+    padding: 10px 14px;
+  }
+  
+  .gallery-modal-counter {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-details-container {
+    padding: 0 12px;
+  }
+  
+  .project-details-title {
+    font-size: 24px;
+  }
+  
+  .project-details-info {
+    padding: 20px;
+  }
+  
+  .project-details-actions {
+    flex-direction: column;
+  }
+  
+  .project-details-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .project-details-gallery {
+    padding: 20px;
+  }
+  
+  .project-details-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+} 
