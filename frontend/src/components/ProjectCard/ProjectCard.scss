@@ -10,10 +10,10 @@
   display: block;
   position: relative;
   overflow: hidden;
-  height: 480px;
   display: flex;
   flex-direction: column;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  flex: 1 1 300px;
 
   &:hover {
     transform: translateY(-8px) scale(1.02);
@@ -98,49 +98,20 @@
 }
 
 // Адаптивность
+@media (max-width: 900px) {
+  .project-card {
+    flex: 1 1 280px;
+  }
+}
+
 @media (max-width: 768px) {
   .project-card {
-    &__image {
-      height: 180px;
-    }
-    
-    &__content {
-      padding: 16px;
-    }
-    
-    &__title {
-      font-size: 16px;
-      margin-bottom: 10px;
-    }
-    
-    &__description {
-      font-size: 13px;
-      margin-bottom: 12px;
-    }
-    
-    &__tag {
-      font-size: 11px;
-      padding: 3px 6px;
-    }
+    flex: 1 1 250px;
   }
 }
 
 @media (max-width: 480px) {
   .project-card {
-    &__image {
-      height: 160px;
-    }
-    
-    &__content {
-      padding: 14px;
-    }
-    
-    &__title {
-      font-size: 15px;
-    }
-    
-    &__description {
-      font-size: 12px;
-    }
+    flex: 1 1 200px;
   }
 } 
