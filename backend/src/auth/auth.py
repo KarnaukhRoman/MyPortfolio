@@ -7,7 +7,7 @@ from fastapi import Depends, HTTPException, status, Request
 from fastapi.security import OAuth2PasswordBearer
 from config import settings
 
-from src.database.database import db
+from database.database import db
 
 class Auth:
     def __init__(self):
