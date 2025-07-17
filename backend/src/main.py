@@ -1,3 +1,5 @@
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 import uvicorn
@@ -22,4 +24,5 @@ app.include_router(project_routers, prefix='/api', tags=['Projects'])
 
 
 if __name__ == "__main__":
-    uvicorn.run("main:app", host=settings.HTTP_HOST, port=settings.HTTP_PORT, reload=True)
+    # uvicorn.run("main:app", host=settings.HTTP_HOST, port=settings.HTTP_PORT, reload=True) For local development
+    uvicorn.run("main:app", host="0.0.0.0", port=int(os.environ.get("PORT", 8000)))
