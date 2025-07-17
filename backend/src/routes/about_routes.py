@@ -1,6 +1,6 @@
 from fastapi import APIRouter, HTTPException
-from src.database.database import db
-from src.schemas.about import AboutMe
+from database.database import db
+from schemas.about import AboutMe
 
 
 router = APIRouter()

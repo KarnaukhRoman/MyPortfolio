@@ -2,10 +2,10 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 import uvicorn
 
-from src.config import settings
-from src.routes.about_routes import router as about_routes
-from src.routes.project_routes import router as project_routers
-from src.auth.auth_routes import router as user_routes
+from config import settings
+from routes.about_routes import router as about_routes
+from routes.project_routes import router as project_routers
+from auth.auth_routes import router as user_routes
 
 app = FastAPI()
 

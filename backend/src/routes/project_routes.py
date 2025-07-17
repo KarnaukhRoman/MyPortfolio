@@ -1,6 +1,6 @@
 from fastapi import APIRouter
-from src.database.database import db
-from src.schemas.project import Project
+from database.database import db
+from schemas.project import Project
 
 
 router = APIRouter()
