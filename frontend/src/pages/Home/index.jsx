@@ -1,6 +1,6 @@
 import './styles.scss';
 import logo from '../../assets/logo.svg';
-import diagram from '../../../public/diagram.svg';
+import diagram from '/diagram.svg';
 
 const Home = () => {
   return (
@@ -30,7 +30,7 @@ const Home = () => {
             </div>
           </div>
           <div className="home__tech-card home__tech-card--diagram">
-            {/* Здесь будет ваша картинка взаимодействия фронтенда и бэкенда */}
+            <img src={diagram} alt="Frontend-Backend Interaction" className="home__tech-diagram" />
           </div>
           <div className="home__tech-card home__tech-card--backend">
             <div className="home__tech-card-title">BACKEND</div>

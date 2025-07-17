@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Box, Typography, TextField, Button, Paper } from '@mui/material';
 import { styled } from '@mui/material/styles';
 import AdminPanel from '../AdminPanel/AdminPanel';
+import { API_URL } from '../../main';
 
 const StyledPaper = styled(Paper)(({ theme }) => ({
   padding: theme.spacing(4),
@@ -28,7 +29,7 @@ const Login: React.FC = () => {
     setError('');
 
     try {
-      const response = await fetch('http://localhost:8000/login', {
+      const response = await fetch(API_URL+'/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

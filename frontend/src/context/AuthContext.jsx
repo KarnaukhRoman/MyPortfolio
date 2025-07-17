@@ -1,4 +1,5 @@
-import { createContext, useContext, useState } from 'react';
+import { createContext, useContext, useState, useMemo } from 'react';
+import { getUserFromToken } from '../utils/jwtUtils';
 
 const AuthContext = createContext();
 
@@ -20,9 +21,10 @@ export const AuthProvider = ({ children }) => {
     localStorage.removeItem('refresh_token');
   };
 
-  const isAuthenticated = () => {
-    return !!accessToken;
-  };
+  // Получаем данные пользователя из токена
+  const user = useMemo(() => {
+    return getUserFromToken(accessToken);
+  }, [accessToken]);
 
   return (
     <AuthContext.Provider value={{ 
@@ -30,8 +32,9 @@ export const AuthProvider = ({ children }) => {
       refreshToken, 
       login, 
       logout, 
-      isAuthenticated,
-      isLoggedIn: !!accessToken 
+      isAuthenticated: !!accessToken,
+      isLoggedIn: !!accessToken,
+      user
     }}>
       {children}
     </AuthContext.Provider>

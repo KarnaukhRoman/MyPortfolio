@@ -27,7 +27,7 @@ function About() {
     }
     }, [data]);
 
-    if (!data || !data.categories) return <div>Завантаження...</div>;
+    if (!data || !data.categories) return <div>Loading...</div>;
         const categories = Object.keys(data.categories).sort(
         (a, b) => categoryOrder.indexOf(a) - categoryOrder.indexOf(b)
     );

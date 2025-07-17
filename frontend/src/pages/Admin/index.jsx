@@ -1,16 +1,21 @@
 import { useState } from 'react';
+import { useAuth } from '../../context/AuthContext';
 import AdminAbout from '../../components/AdminAbout';
 import AdminProjects from '../../components/AdminProjects';
 import './Admin.scss';
 
 function Admin() {
   const [section, setSection] = useState('about');
+  const { user } = useAuth();
 
   return (
     <div className="admin-page">
       <div className="admin-content">
         <header className="admin-header">
           <h1 className="admin-header__title">Admin Panel</h1>
+          {user && (
+            <p className="admin-header__welcome">Welcome back, {user.name}!</p>
+          )}
         </header>
         
         <div className="admin-section">

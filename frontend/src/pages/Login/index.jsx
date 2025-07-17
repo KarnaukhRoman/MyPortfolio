@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
 import './styles.scss';
+import { API_URL } from '../../main';
 
 function Login() {
   const [form, setForm] = useState({ email: '', password: '' });
@@ -11,7 +12,6 @@ function Login() {
   const { isLoggedIn, login, logout } = useAuth();
   const navigate = useNavigate();
 
-  const API_URL = import.meta.env.VITE_API_URL;
 
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
@@ -34,10 +34,11 @@ function Login() {
       if (!response.ok) {
         throw new Error('Login failed');
       }
-      const data = await response.json();
-      login(data.access_token, data.refresh_token);
-      setStatus('Login successful!');
-    } catch (error) {
+          const data = await response.json();
+    login(data.access_token, data.refresh_token);
+    setStatus('Login successful!');
+    navigate('/admin');
+  } catch (error) {
       setStatus('Login failed. Please check your credentials.');
     } finally {
       setLoading(false);

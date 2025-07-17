@@ -47,6 +47,26 @@
     display: none;
   }
 }
+
+.header__user-welcome {
+  display: flex;
+  align-items: center;
+  margin-right: 16px;
+  
+  @media (max-width: 900px) {
+    display: none;
+  }
+}
+
+.header__welcome-text {
+  color: #007AFF;
+  font-weight: 500;
+  font-size: 16px;
+  background: rgba(0, 122, 255, 0.1);
+  padding: 6px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
 .header__link {
   color: #222;
   text-decoration: none;
@@ -58,6 +78,10 @@
   display: flex;
   align-items: center;
   gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
   &:hover,
   &--active {
     color: #007aff;
@@ -120,6 +144,10 @@
   align-items: center;
   gap: 10px;
   transition: background 0.2s, color 0.2s;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
   &:hover {
     background: #eaeaea;
     color: #007aff;

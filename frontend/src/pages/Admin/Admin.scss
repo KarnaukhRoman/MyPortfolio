@@ -1,4 +1,4 @@
-@import '../Login/styles.scss';
+@use '../Login/styles.scss';
 
 /* You can add admin-specific overrides below */
 
@@ -61,6 +61,21 @@
 
     @media (max-width: 480px) {
       font-size: 1.25rem;
+    }
+  }
+
+  &__welcome {
+    font-size: 1rem;
+    color: #666;
+    margin: 0.5rem 0 0 0;
+    font-weight: 400;
+
+    @media (max-width: 768px) {
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 0.85rem;
     }
   }
 }

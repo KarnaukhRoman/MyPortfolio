@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
 import './styles.scss';
 
@@ -18,71 +18,59 @@ const getPageTitle = (pathname) => {
     case '/projects': return 'Projects';
     case '/contact': return 'Contact';
     case '/login': return 'Login';
+    case '/admin': return 'Management';
     case '/': return 'Home';
     default: return '';
   }
 };
 
-const menuItems = [
-  { path: '/', label: 'Home' },
-  { path: '/about', label: 'About me' },
-  { path: '/projects', label: 'Projects' },
-  { path: '/contact', label: 'Contact' },
-  // Manager и Login/Logout добавим отдельно
-];
-
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
-  const navigate = useNavigate();
-  const { isLoggedIn, logout } = useAuth();
+  const { isLoggedIn, logout, user } = useAuth();
   const pageTitle = getPageTitle(location.pathname);
+
+  const handleLogout = () => {
+    logout();
+  };
+
+  const menuItems = [
+    { path: '/', label: 'Home' },
+    { path: '/about', label: 'About me' },
+    { path: '/projects', label: 'Projects' },
+    { path: '/contact', label: 'Contact' },
+    ...(isLoggedIn ? [{ path: '/admin', label: 'Management' }] : []),
+    { path: '/login', label: isLoggedIn ? 'Logout' : 'Login' },
+  ];
 
   useEffect(() => {
     setMenuOpen(false);
   }, [location.pathname]);
 
-  const handleLogout = (e) => {
-    e.preventDefault();
-    logout();
-    navigate('/login');
-  };
-
-  // Формируем меню динамически
-  const fullMenu = [
-    ...menuItems.slice(0, 4), // Home, About, Projects, Contact
-    ...(isLoggedIn ? [{ path: '/admin', label: 'Manager' }] : []), // вставляем Manager если залогинен
-    {
-      path: isLoggedIn ? '/logout' : '/login',
-      label: isLoggedIn ? 'Logout' : 'Login',
-      onClick: isLoggedIn ? handleLogout : undefined,
-    },
-  ];
-
   return (
     <header className="header">
       <div className="container header__container">
         <nav className="header__nav">
-          {fullMenu.map((item, idx) =>
-            item.onClick ? (
-              <a
-                href="#"
-                className={`header__link${location.pathname === item.path ? ' header__link--active' : ''}`}
-                onClick={item.onClick}
-                key={item.label}
+          {isLoggedIn && user && (
+            <div className="header__user-welcome">
+              <span className="header__welcome-text">Welcome, {user.name}!</span>
+            </div>
+          )}
+          {menuItems.map(item => (
+            item.path === '/login' && isLoggedIn ? (
+              <button
+                key={item.path}
+                onClick={handleLogout}
+                className="header__link"
               >
                 {item.label}
-              </a>
+              </button>
             ) : (
-              <Link
-                key={item.path}
-                to={item.path}
-                className={`header__link${location.pathname === item.path ? ' header__link--active' : ''}`}
-              >
+              <Link key={item.path} to={item.path} className={`header__link${location.pathname === item.path ? ' header__link--active' : ''}`}>
                 {item.label}
               </Link>
             )
-          )}
+          ))}
         </nav>
         <button className="header__burger" onClick={() => setMenuOpen(!menuOpen)} aria-label="Open menu">
           <span className="header__burger-icon" />
@@ -100,50 +88,28 @@ const Header = () => {
           <div className="header__mobile-overlay" onClick={() => setMenuOpen(false)} />
           <div className="header__slide-menu">
             <nav className="header__slide-nav">
-              {fullMenu.map((item, idx) =>
-                item.onClick ? (
-                  <a
-                    href="#"
+              {menuItems.map(item => (
+                item.path === '/login' && isLoggedIn ? (
+                  <button
+                    key={item.path}
+                    onClick={() => {
+                      handleLogout();
+                      setMenuOpen(false);
+                    }}
                     className="header__slide-link"
-                    onClick={item.onClick}
-                    key={item.label + '-mobile'}
                   >
                     {item.label}
-                  </a>
+                  </button>
                 ) : (
-                  <Link
-                    key={item.path}
-                    to={item.path}
-                    className="header__slide-link"
-                    onClick={() => setMenuOpen(false)}
-                  >
+                  <Link key={item.path} to={item.path} className="header__slide-link" onClick={() => setMenuOpen(false)}>
                     {item.label}
                   </Link>
                 )
-              )}
+              ))}
             </nav>
           </div>
         </>
       )}
-      {/*
-      // СТАРЫЙ КОД МЕНЮ (для отката)
-      {menuItems.map(item => {
-        if (item.path === '/login') {
-          return isLoggedIn ? (
-            <a href="#" className="header__link" onClick={handleLogout} key="logout">Logout</a>
-          ) : (
-            <Link key={item.path} to={item.path} className={`header__link${location.pathname === item.path ? ' header__link--active' : ''}`}>
-              {item.label}
-            </Link>
-          );
-        }
-        return (
-          <Link key={item.path} to={item.path} className={`header__link${location.pathname === item.path ? ' header__link--active' : ''}`}>
-            {item.label}
-          </Link>
-        );
-      })}
-      */}
     </header>
   );
 };
