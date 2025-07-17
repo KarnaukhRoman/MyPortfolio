@@ -1,6 +1,6 @@
 from fastapi import APIRouter, HTTPException, Form
 from fastapi.security import HTTPBearer
-from src.schemas.user import UserSignup
+from schemas.user import UserSignup
 
 from auth.auth import auth_service
 from database.database import db
