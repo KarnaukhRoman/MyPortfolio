@@ -36,5 +36,5 @@ async def login(email: str = Form(...), password: str = Form(...)):
     if not auth_service.verify_password(password, user["hashed_password"]):
         raise HTTPException(status_code=401, detail="Incorrect password")
 
-    token = await auth_service.create_access_token({"sub": user["email"]})
+    token = await auth_service.create_access_token({"sub": user["email"], "name": user["first_name"]})
     return {"access_token": token, "refresh_token":"YOUR_REFRESH_TOKEN", "token_type": "bearer"}
