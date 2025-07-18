@@ -12,9 +12,10 @@ const Home = () => {
           </div>
           <div className="home__welcome-text">
             <div className="home__welcome-title-block">
-              <h1 className="home__title">Welcome</h1>
+              <h1 className="home__title">Bienvenue sur mon site !</h1>
             </div>
-            <p className="home__desc">Lorem ipsum dolor sit amet consectetur. In ornare venenatis posuere eu.</p>
+            <p className="home__desc">Je m'appelle Roman — un développeur web passionné par le code et la résolution de défis complexes.
+Découvre mes projets, dans lesquels j’ai investi mon expérience et mon inspiration — ils en disent plus que des mots.</p>
             <a href="#" className="home__cv-btn">Download my CV</a>
           </div>
         </div>
