@@ -9,6 +9,11 @@ const Home = () => {
         <div className="home__welcome-content">
           <div className="home__avatar-placeholder">
             {/* Здесь будет фото */}
+           <img 
+              src={`/images/i-am.jpg`} 
+              alt={`je suis`}
+              className="home__avatar-img"
+            />
           </div>
           <div className="home__welcome-text">
             <div className="home__welcome-title-block">

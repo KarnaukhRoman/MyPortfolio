@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 // import data from "../../database/about.json"; // Импорт JSON
-import ImgAbout from "../../assets/1024.jpeg";
+import ImgAbout from "../../../public/images/i-am-2.jpg";
 import useFetch from "../../utils/hooks"
 // 
 import {API_URL} from '../../main'
