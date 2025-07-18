@@ -92,7 +92,7 @@ const ProjectDetails = () => {
         <section className="project-details-main">
           <div className="project-details-image">
             <img 
-              src={`/src/images/${project.main_image}`} 
+              src={`/images/${project.main_image}`} 
               alt={project.title}
               className="project-details-main-img"
             />
