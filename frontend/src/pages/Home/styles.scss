@@ -14,10 +14,14 @@
 .home__welcome-content {
   display: flex;
   align-items: center;
-  gap: 48px;
+  gap: 64px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
   @media (max-width: 900px) {
     flex-direction: column;
-    gap: 24px;
+    gap: 32px;
+    padding: 0 16px;
   }
 }
 .home__avatar-placeholder {
@@ -32,13 +36,15 @@
   }
 }
 .home__welcome-text {
-  max-width: 400px;
+  max-width: 600px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   @media (max-width: 900px) {
     align-items: center;
     text-align: center;
+    max-width: 100%;
+    padding: 0 16px;
   }
 }
 .home__welcome-title-block {
@@ -59,6 +65,11 @@
   font-size: 20px;
   margin-bottom: 24px;
   color: #444;
+  line-height: 1.6;
+  @media (max-width: 900px) {
+    font-size: 18px;
+    line-height: 1.5;
+  }
 }
 .home__cv-btn {
   background: #222;
