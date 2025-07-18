@@ -77,18 +77,51 @@ function About() {
                                 </ul>
                             </div>
                         ))}
-                    {selectedCategory === "skills" &&
-                        data.categories.skills.map((skill, index) => (
-                            <div key={index} className="about-card about-card--skill">
-                                <div className="about-card__skill-title">{skill.technology}</div>
-                                <div className="about-card__skill-desc">{skill.description}</div>
-                                <div className="about-card__skill-level">
-                                    {[...Array(5)].map((_, i) => (
-                                        <span key={i} className={`about-card__dot${i < skill.level ? ' about-card__dot--active' : ''}`}></span>
-                                    ))}
-                                </div>
-                            </div>
-                        ))}
+                    {selectedCategory === "skills" && (
+                        <div className="about-skills">
+                            {(() => {
+                                // Group skills by category
+                                const skillsByCategory = data.categories.skills.reduce((acc, skill) => {
+                                    if (!acc[skill.category]) {
+                                        acc[skill.category] = [];
+                                    }
+                                    acc[skill.category].push(skill);
+                                    return acc;
+                                }, {});
+
+                                // Category display names
+                                const categoryNames = {
+                                    frontend: "Frontend",
+                                    backend: "Backend", 
+                                    database: "Database",
+                                    devops: "DevOps",
+                                    réseau: "Network",
+                                    sécurité: "Security"
+                                };
+
+                                return Object.entries(skillsByCategory).map(([category, skills]) => (
+                                    <div key={category} className="about-skills-category">
+                                        <h3 className="about-skills-category-title">
+                                            {categoryNames[category] || category}
+                                        </h3>
+                                        <div className="about-skills-grid">
+                                            {skills.map((skill, index) => (
+                                                <div key={index} className="about-card about-card--skill">
+                                                    <div className="about-card__skill-title">{skill.technology}</div>
+                                                    <div className="about-card__skill-desc">{skill.description}</div>
+                                                    <div className="about-card__skill-level">
+                                                        {[...Array(5)].map((_, i) => (
+                                                            <span key={i} className={`about-card__dot${i < skill.level ? ' about-card__dot--active' : ''}`}></span>
+                                                        ))}
+                                                    </div>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+                                ));
+                            })()}
+                        </div>
+                    )}
                     {selectedCategory === "biography" && <div className="about-card about-card--bio">{data.categories.biography || data.bio}</div>}
                 </div>
             </div>

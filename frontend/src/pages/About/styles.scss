@@ -210,6 +210,23 @@
     gap: 6px;
     box-sizing: border-box;
   }
+  
+  // Skills mobile
+  .about-skills-category-title {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+  
+  .about-skills-grid {
+    gap: 12px;
+  }
+  
+  .about-card--skill {
+    flex: 1 1 100%;
+    max-width: 100%;
+    padding: 10px 4vw;
+  }
+  
   .about-card__skill-title {
     font-size: 16px;
   }
@@ -231,4 +248,41 @@
   .header__mobile-title {
     display: block;
   }
+}
+
+// Skills section
+.about-skills {
+  margin-top: 32px;
+}
+
+.about-skills-category {
+  margin-bottom: 32px;
+  
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.about-skills-category-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin: 0 0 16px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #007aff;
+  display: inline-block;
+}
+
+.about-skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.about-card--skill {
+  align-items: flex-start;
+  flex: 1 1 300px;
+  max-width: 320px;
 } 
+
+ 
