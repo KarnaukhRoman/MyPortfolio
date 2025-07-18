@@ -24,6 +24,7 @@ const ProtectedRoute = ({ children }) => {
 };
 
 // import './App.css'
+console.log("Base:", window.location.pathname);
 
 function App() {
   return (
