@@ -8,7 +8,7 @@ const ProjectCard = ({ project }) => {
     <Link to={`/projects/${_id}`} className="project-card">
       <div className="project-card__image">
         <img 
-          src={`/src/images/${main_image}`} 
+          src={`images/${main_image}`} 
           alt={title}
           className="project-card__img"
         />
