@@ -186,7 +186,7 @@ const ProjectDetails = () => {
                   onClick={() => openGallery(index)}
                 >
                   <img 
-                    src={`/src/images/${image}`} 
+                    src={`/images/${image}`} 
                     alt={`${project.title} screenshot ${index + 1}`}
                     className="project-details-gallery-img"
                   />
@@ -210,7 +210,7 @@ const ProjectDetails = () => {
             
             <div className="gallery-modal-image-container">
               <img 
-                src={`/src/images/${project.images[currentImageIndex]}`} 
+                src={`/images/${project.images[currentImageIndex]}`} 
                 alt={`${project.title} screenshot ${currentImageIndex + 1}`}
                 className="gallery-modal-image"
               />
