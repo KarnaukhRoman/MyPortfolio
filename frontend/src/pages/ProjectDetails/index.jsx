@@ -83,7 +83,7 @@ const ProjectDetails = () => {
             onClick={() => navigate('/projects')}
             className="project-details-back-btn"
           >
-            ← Back to Projects
+            ← Retour aux projets
           </button>
           <h1 className="project-details-title">{project.title}</h1>
         </header>

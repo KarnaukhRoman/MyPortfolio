@@ -16,7 +16,7 @@ function Projects() {
     <div className="projects">
       <section className="projects-main">
         <div className="projects-main__content">
-          <h1 className="projects-title">My Projects</h1>
+          <h1 className="projects-title">Mes Projets</h1>
           <div className="projects-grid">
             {projects.map((project) => (
               <ProjectCard key={project._id} project={project} />

@@ -12,7 +12,7 @@ function Admin() {
     <div className="admin-page">
       <div className="admin-content">
         <header className="admin-header">
-          <h1 className="admin-header__title">Admin Panel</h1>
+          <h1 className="admin-header__title">Panneau d'administration</h1>
           {user && (
             <p className="admin-header__welcome">Welcome back, {user.name}!</p>
           )}

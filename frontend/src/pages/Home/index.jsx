@@ -35,13 +35,13 @@ const Home = () => {
             </div>
             <p className="home__desc">Je m'appelle Roman — un développeur web passionné par le code et la résolution de défis complexes.
 Découvre mes projets, dans lesquels j'ai investi mon expérience et mon inspiration — ils en disent plus que des mots.</p>
-            <button onClick={handleDownloadCV} className="home__cv-btn">Download my CV</button>
+            <button onClick={handleDownloadCV} className="home__cv-btn">Télécharger mon CV</button>
           </div>
         </div>
       </section>
       <section className="home__tech">
         <div className="home__tech-blocks">
-          <h2 className="home__tech-title">Technologies used in building this portfolio</h2>
+          <h2 className="home__tech-title">Technologies utilisées pour construire ce portfolio</h2>
           <div className="home__tech-card home__tech-card--frontend">
             <div className="home__tech-card-title">FRONTEND</div>
             <div className="home__tech-list">

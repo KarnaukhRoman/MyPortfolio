@@ -7,13 +7,13 @@ const Page404 = () => {
       <div className="not-found-container">
         <div className="not-found-content">
           <h1 className="not-found-title">404</h1>
-          <h2 className="not-found-subtitle">Page Not Found</h2>
+          <h2 className="not-found-subtitle">Page non trouvée</h2>
           <p className="not-found-description">
             The page you're looking for doesn't exist or has been moved.
           </p>
           <div className="not-found-actions">
             <Link to="/" className="not-found-btn not-found-btn--primary">
-              Go Home
+              Retour à l'accueil
             </Link>
           </div>
         </div>

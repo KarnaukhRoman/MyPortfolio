@@ -45,7 +45,7 @@ function Contact() {
   return (
     <div className="contact-page">
       <div className="contact-card">
-        <div className="contact-title">Contact Me</div>
+        <div className="contact-title">Contactez-moi</div>
         <form className="contact-form" onSubmit={handleSubmit}>
           <input
             className="contact-input"

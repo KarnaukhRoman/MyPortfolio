@@ -56,7 +56,7 @@ function Login() {
       <div className="login-card">
         {!isLoggedIn ? (
           <>
-            <h2 className="login-title">Sign In</h2>
+            <h2 className="login-title">Se connecter</h2>
             <form className="login-form" onSubmit={handleSubmit}>
               <input
                 type="email"

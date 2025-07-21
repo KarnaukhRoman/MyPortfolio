@@ -14,12 +14,12 @@ const icons = {
 
 const getPageTitle = (pathname) => {
   switch (pathname) {
-    case '/about': return 'About me';
-    case '/projects': return 'Projects';
+    case '/about': return 'À propos';
+    case '/projects': return 'Projets';
     case '/contact': return 'Contact';
-    case '/login': return 'Login';
-    case '/admin': return 'Management';
-    case '/': return 'Home';
+    case '/login': return 'Connexion';
+    case '/admin': return 'Gestion';
+    case '/': return 'Accueil';
     default: return '';
   }
 };
@@ -35,12 +35,12 @@ const Header = () => {
   };
 
   const menuItems = [
-    { path: '/', label: 'Home' },
-    { path: '/about', label: 'About me' },
-    { path: '/projects', label: 'Projects' },
+    { path: '/', label: 'Accueil' },
+    { path: '/about', label: 'À propos' },
+    { path: '/projects', label: 'Projets' },
     { path: '/contact', label: 'Contact' },
-    ...(isLoggedIn ? [{ path: '/admin', label: 'Management' }] : []),
-    { path: '/login', label: isLoggedIn ? 'Logout' : 'Login' },
+    ...(isLoggedIn ? [{ path: '/admin', label: 'Gestion' }] : []),
+    { path: '/login', label: isLoggedIn ? 'Déconnexion' : 'Connexion' },
   ];
 
   useEffect(() => {
@@ -53,7 +53,7 @@ const Header = () => {
         <nav className="header__nav">
           {isLoggedIn && user && (
             <div className="header__user-welcome">
-              <span className="header__welcome-text">Welcome, {user.name}!</span>
+              <span className="header__welcome-text">Bienvenue, {user.name} !</span>
             </div>
           )}
           {menuItems.map(item => (
